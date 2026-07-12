@@ -1,7 +1,6 @@
 import ONE_POINT_EIGHT_ITEMS from "./minecraft-data/data/pc/1.8/items.json" with { type: "json" };
 
 /**
- *
  * @example
  *
  * ```ts
