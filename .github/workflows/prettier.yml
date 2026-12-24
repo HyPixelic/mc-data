@@ -11,6 +11,6 @@ jobs:
       - name: Use PNPM Package Manager
         uses: pnpm/action-setup@v6
         with:
-          version: 11
+          version: 12
       - name: Check formatting via Prettier
         run: pnpm prettier:check
